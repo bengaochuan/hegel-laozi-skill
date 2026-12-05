@@ -1,5 +1,7 @@
 # hegel-skill
 
+**English** | [简体中文](./README.zh-CN.md) | [Deutsch](./README.de.md)
+
 > What if Hegel used AI? An Agent Skill that fights sycophancy with dual-layer dialectics (`Q`/`¬Q` → `Q*`, `S`/`¬S` → `S*`) for coding, decisions, and fact-based inquiry.
 
 ## Why `hegel`?
