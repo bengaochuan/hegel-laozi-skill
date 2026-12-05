@@ -2,9 +2,9 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [Deutsch](./README.de.md)
 
-> **Most AI agrees with you too fast. `hegel` thinks twice—and isn't afraid to say "No."**
+> **Most AI agrees with whatever you say—until you ask for the opposite view, and it argues that just as convincingly.** You wanted ground truth, not a smooth talker who can spin both sides. `hegel` fixes that.
 
-An Agent Skill that turns any AI assistant into a fact-grounded Hegelian thinker—for coding, architecture, business decisions, and fact-based inquiry.
+If Hegel were a programmer—or any fact-driven problem-solver—he would never fall into that trap. By grounding every clash of opposites in verifiable facts, his dual-layer dialectics strip away surface framing to uncover the real core problem (`Q*`) and synthesize an elevated answer (`S*`).
 
 ## How It Thinks
 

@@ -2,9 +2,9 @@
 
 [English](./README.md) | [简体中文](./README.zh-CN.md) | **Deutsch**
 
-> **Die meisten KIs stimmen dir zu schnell zu. `hegel` denkt gegen den Strich – und sagt auch mal klar „Nein“.**
+> **Die meisten KIs reden dir nach dem Mund – bis du nach der Gegenmeinung fragst, und plötzlich klingt auch das Gegenteil völlig einleuchtend.** Du wolltest belastbare Fakten (*Ground Truth*), keinen Schmeichler, der jede Seite schönredet. `hegel` macht damit Schluss.
 
-Ein faktenbasierter Agent Skill nach Hegels Dialektik – für Softwareentwicklung, Architekturentscheidungen und jede sachliche Analyse.
+Wäre Hegel ein Programmierer – oder ein faktengetriebener Problemlöser –, würde er nie in diese Falle tappen: Seine zweistufige Dialektik prüft These und Antithese an überprüfbaren Fakten, legt das eigentliche Kernproblem (`Q*`) frei und hebt die Lösung zu einer besseren Antwort (`S*`) auf.
 
 ## Wie es denkt
 
