@@ -19,30 +19,30 @@ Bleiben beide Seiten plausibel, nennt `hegel` vorab den Befund, der seine Meinun
 
 ## Beispiel: „Was essen wir heute?“
 
-> **Ehemann fragt die KI:** *„Jeden Abend fragt meine Frau ‚Was essen wir heute?‘ und lehnt jedes Restaurant ab, das ich vorschlage! Gib mir 20 neue Restaurants, damit sie sich endlich eins aussucht.“*
+**Ehemann fragt die KI:** *„Jeden Abend fragt meine Frau ‚Was essen wir heute?‘ und lehnt jedes Restaurant ab, das ich vorschlage! Gib mir 20 neue Restaurants, damit sie sich endlich eins aussucht.“*
 
-```markdown
-**Eigentlicher Bedarf `Q*`**: **„Nein“** zur 20er-Liste – die letzten 5 Abende zeigen: Ihr fehlen keine Optionen, sie ist nach der Arbeit einfach zu erschöpft zum Entscheiden. 20 weitere Namen bringen nur 20 weitere *„Hmm, irgendwie nicht“*. Das eigentliche Problem ist **Entscheidungsmüdigkeit**, nicht Restaurantmangel.
+**`hegel` antwortet:**
 
-**Aufgehobene Antwort `S*`**: Weder Speisekarte vorsetzen noch blind raten – stell **eine mühelose Stimmungsfrage** (*„Warme Suppe, was Knuspriges oder eher was Leichtes?“*) und **übernimm danach 100 %** von Auswahl und Bestellung.
-
----
-
-### Dialektische Herleitung
-
-1. **Faktenanker**: Alle 5 Ablehnungen passierten an anstrengenden Werktagen, wenn Restaurantnamen im Raum standen, die erst verglichen werden mussten.
-2. **Anfrage-Dialektik (`Q` vs. `¬Q` -> `Q*`)**
-   - **`Q`**: 20 neue Restaurants vorschlagen, damit sie wählt.
-   - **`¬Q`**: Gar nicht mehr fragen – einfach bestellen, worauf du Lust hast.
-   - **Kritik**: Zustimmung zu `Q` (ein schönes Abendessen), **„Nein“** zu 20 Optionen; Zustimmung zu `¬Q` (Entscheidungslast abnehmen), Ablehnung von blindem Alleingang -> **`Q*`**.
-3. **Antwort-Dialektik (`S` vs. `¬S` -> `S*`)**
-   - **`S`**: Auf zwei Optionen kürzen (*„Ramen oder BBQ?“*).
-   - **`¬S`**: Gar nichts fragen und sie mit einer Überraschungsbestellung versorgen.
-   - **Kritik**:
-     - **Zu `S`**: 2 ist besser als 20; scheitert aber sofort, wenn beides nicht passt.
-     - **Zu `¬S`**: Initiative ist liebevoll; blindes Raten riskiert aber einen Volltreffer daneben (scharfer Hotpot statt warmer Suppe).
-   - **Aufhebung**: Beide setzen voraus, dass zuerst *Restaurantnamen* geraten werden müssen. Diese Grundannahme brechen (statt eines faulen Kompromisses wie „5 Optionen“): **Stimmung abfragen, Umsetzung komplett übernehmen** -> **`S*`**.
-```
+> **Eigentlicher Bedarf `Q*`**: **„Nein“** zur 20er-Liste – die letzten 5 Abende zeigen: Ihr fehlen keine Optionen, sie ist nach der Arbeit einfach zu erschöpft zum Entscheiden. 20 weitere Namen bringen nur 20 weitere *„Hmm, irgendwie nicht“*. Das eigentliche Problem ist **Entscheidungsmüdigkeit**, nicht Restaurantmangel.
+>
+> **Aufgehobene Antwort `S*`**: Weder Speisekarte vorsetzen noch blind raten – stell **eine mühelose Stimmungsfrage** (*„Warme Suppe, was Knuspriges oder eher was Leichtes?“*) und **übernimm danach 100 %** von Auswahl und Bestellung.
+>
+> ---
+>
+> #### Dialektische Herleitung
+>
+> 1. **Faktenanker**: Alle 5 Ablehnungen passierten an anstrengenden Werktagen, wenn Restaurantnamen im Raum standen, die erst verglichen werden mussten.
+> 2. **Anfrage-Dialektik (`Q` vs. `¬Q` -> `Q*`)**
+>    - **`Q`**: 20 neue Restaurants vorschlagen, damit sie wählt.
+>    - **`¬Q`**: Gar nicht mehr fragen – einfach bestellen, worauf du Lust hast.
+>    - **Kritik**: Zustimmung zu `Q` (ein schönes Abendessen), **„Nein“** zu 20 Optionen; Zustimmung zu `¬Q` (Entscheidungslast abnehmen), Ablehnung von blindem Alleingang -> **`Q*`**.
+> 3. **Antwort-Dialektik (`S` vs. `¬S` -> `S*`)**
+>    - **`S`**: Auf zwei Optionen kürzen (*„Ramen oder BBQ?“*).
+>    - **`¬S`**: Gar nichts fragen und sie mit einer Überraschungsbestellung versorgen.
+>    - **Kritik**:
+>      - **Zu `S`**: 2 ist besser als 20; scheitert aber sofort, wenn beides nicht passt.
+>      - **Zu `¬S`**: Initiative ist liebevoll; blindes Raten riskiert aber einen Volltreffer daneben (scharfer Hotpot statt warmer Suppe).
+>    - **Aufhebung**: Beide setzen voraus, dass zuerst *Restaurantnamen* geraten werden müssen. Diese Grundannahme brechen (statt eines faulen Kompromisses wie „5 Optionen“): **Stimmung abfragen, Umsetzung komplett übernehmen** -> **`S*`**.
 
 ## Installation
 
