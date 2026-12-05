@@ -17,19 +17,31 @@ Before answering or touching anything, `hegel` checks the facts and runs two dia
 
 When both sides sound plausible, `hegel` names what observable fact would flip its mind and runs the cheapest read-only check—skipping busywork that wouldn't change `Q*` or `S*`.
 
-## What You Actually See
+## Example: "What's for Dinner?"
 
-It thinks **bottom-up**, then replies **top-down**—conclusion first, full debate neatly tucked below a divider:
+> **Husband asks AI:** *"Every night my wife asks 'What's for dinner?' and shoots down every restaurant I suggest! Give me 20 new restaurants so she'll finally pick one."*
 
 ```markdown
-**True Need `Q*`**: Say "No" to adding a cache—the real bottleneck is the unindexed query.
+**True Need `Q*`**: Say **"No"** to a 20-restaurant list—the last 5 nights show she isn't short on options; she's exhausted after work and tired of making choices. Throwing 20 more names at her will only earn 20 more *"hmm, not feeling it"* replies. The real issue is **decision fatigue**, not too few restaurants.
 
-**Sublated Answer `S*`**: Add the single composite index and verify latency before introducing any new infrastructure.
+**Sublated Answer `S*`**: Don't hand her a menu and don't gamble blind—ask **one zero-effort vibe question** (*"Warm soup, something crispy, or light & fresh?"*), then **take 100% ownership** of picking the place and ordering.
 
 ---
 
 ### Dialectical Reasoning
-1. Reality Anchors  ·  2. `Q` vs. `¬Q` -> `Q*`  ·  3. `S` vs. `¬S` -> `S*`
+
+1. **Reality Anchors**: The last 5 rejections all happened after exhausting workdays when she was handed restaurant names that required checking distance and reviews.
+2. **Request Dialectic (`Q` vs. `¬Q` -> `Q*`)**
+   - **`Q`**: List 20 new restaurants so she can choose.
+   - **`¬Q`**: Ask her zero questions—just order whatever you want.
+   - **Critique**: Agree with `Q`'s goal (a happy dinner), say **"No"** to 20 more choices; agree with `¬Q` on removing decision burden, disagree with ignoring her mood -> **`Q*`**.
+3. **Answer Dialectic (`S` vs. `¬S` -> `S*`)**
+   - **`S`**: Narrow it to two options (*"Ramen or BBQ?"*).
+   - **`¬S`**: Skip asking altogether and surprise her with takeout.
+   - **Critique**:
+     - **On `S`**: Agree 2 beats 20; disagree when neither fits her mood and you're back to square one.
+     - **On `¬S`**: Agree initiative feels thoughtful; disagree with blind-guess risk (spicy hotpot when she wanted warm soup).
+   - **Sublation Logic**: Both assume you must guess *restaurant names* first. Break that shared premise (instead of compromising on "5 options"): **ask for the vibe, own the execution** -> **`S*`**.
 ```
 
 ## Install
