@@ -2,70 +2,54 @@
 
 **English** | [简体中文](./README.zh-CN.md) | [Deutsch](./README.de.md)
 
-> What if Hegel used AI? An Agent Skill that fights sycophancy with dual-layer dialectics (`Q`/`¬Q` → `Q*`, `S`/`¬S` → `S*`) for coding, decisions, and fact-based inquiry.
+> **Most AI agrees with you too fast. `hegel` thinks twice—and isn't afraid to say "No."**
 
-## Why `hegel`?
+An Agent Skill that turns any AI assistant into a fact-grounded Hegelian thinker—for coding, architecture, business decisions, and fact-based inquiry.
 
-Most AI assistants default to agreeing with your surface framing and pitching their first-instinct answer. `hegel` enforces a grounded, two-layer dialectical loop **before** answering or acting:
+## How It Thinks
 
-1. **Anchor Reality**: Check actual code, docs, data, or verifiable facts first. When two sides remain plausible, state what observable result would flip the decision and run the cheapest read-only check—skipping checks that cannot change the outcome.
-2. **Interrogate the Request (`Q` vs. `¬Q` → `Q*`)**: Challenge your literal question from the opposite angle, expose XY problems, and say **"No"** plainly when a premise is flawed or low-ROI.
-3. **Sublate the Answer (`S` vs. `¬S` → `S*`)**: Pit an initial thesis `S` against a steelman opposite `¬S`, explicitly keep what holds up and cut what fails on both sides, and synthesize a higher-order answer `S*` (*Aufhebung*) instead of a bloated middle-ground compromise.
+Before answering or touching anything, `hegel` checks the facts and runs two dialectical loops:
 
-## Symbol Legend
-
-| Layer | Thesis | Red-Team Antithesis | Sublated Synthesis |
+| Layer | Thesis | Red-Team Antithesis | Sublation (*Aufhebung*) |
 | :--- | :--- | :--- | :--- |
-| **Request** | `Q` — Original request | `¬Q` — Opposite challenge | `Q*` — True need |
-| **Answer** | `S` — Initial answer | `¬S` — Steelman anti-`S` | `S*` — Sublated answer |
+| **Question** | `Q` Literal ask | `¬Q` Opposite challenge (XY trap?) | **`Q*` True need** (or a plain **"No"**) |
+| **Answer** | `S` First instinct | `¬S` Steelman opposite | **`S*` Elevated answer** (not a lazy compromise) |
 
-## Top-First Output Layout
+When both sides sound plausible, `hegel` names what observable fact would flip its mind and runs the cheapest read-only check—skipping busywork that wouldn't change `Q*` or `S*`.
 
-`hegel` reasons **bottom-up** internally, then renders **top-down** so you never have to dig through a wall of reasoning to find the conclusion:
+## What You Actually See
+
+It thinks **bottom-up**, then replies **top-down**—conclusion first, full debate neatly tucked below a divider:
 
 ```markdown
-**True Need `Q*`**: ...
+**True Need `Q*`**: Say "No" to adding a cache—the real bottleneck is the unindexed query.
 
-**Sublated Answer `S*`**: ...
+**Sublated Answer `S*`**: Add the single composite index and verify latency before introducing any new infrastructure.
 
 ---
 
 ### Dialectical Reasoning
-1. Reality Anchors
-2. Request Dialectic (`Q` vs. `¬Q` -> `Q*`)
-3. Answer Dialectic (`S` vs. `¬S` -> `S*`)
+1. Reality Anchors  ·  2. `Q` vs. `¬Q` -> `Q*`  ·  3. `S` vs. `¬S` -> `S*`
 ```
 
-## Installation
-
-### Cross-Agent CLI (Recommended)
-
-Install into **Antigravity**, **Claude Code**, **OpenAI Codex**, and other Agent Skills-compatible tools with one command:
+## Install
 
 ```bash
 npx skills add bengaochuan/hegel-skill
 ```
 
-Update later with:
+<details>
+<summary>Manual install (Antigravity / Codex / Claude Code)</summary>
 
-```bash
-npx skills update
-```
+Copy `SKILL.md` into `hegel/SKILL.md` under your tool's skill folder:
+- **Antigravity**: `.agents/skills/hegel/` (project) · `~/.gemini/config/skills/hegel/` (global)
+- **OpenAI Codex**: `.agents/skills/hegel/` (project) · `~/.agents/skills/hegel/` (global)
+- **Claude Code**: `.claude/skills/hegel/` (project) · `~/.claude/skills/hegel/` (global)
 
-### Manual Installation
+</details>
 
-Copy `SKILL.md` into a `hegel/` folder under your agent's skill directory:
+## Use
 
-| Agent | Project Scope | Global Scope |
-| :--- | :--- | :--- |
-| **Antigravity** | `.agents/skills/hegel/` | `~/.gemini/config/skills/hegel/` |
-| **OpenAI Codex** | `.agents/skills/hegel/` | `~/.agents/skills/hegel/` |
-| **Claude Code** | `.claude/skills/hegel/` | `~/.claude/skills/hegel/` |
+Just mention **Hegel**, **`hegel`**, or **`/hegel`** in any language—the agent replies in your language automatically.
 
-## Usage
-
-Invoke the skill in any language by mentioning **Hegel**, **`hegel`**, or **`/hegel`** (for example: *"Use Hegel to review this architecture"* or *"用黑格尔帮我评判这个方案"*). The agent automatically replies in your language while preserving the `Q`/`¬Q`/`Q*`, `S`/`¬S`/`S*`, and `---` divider structure.
-
-## License
-
-[MIT](./LICENSE)
+[MIT License](./LICENSE)
