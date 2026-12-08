@@ -87,14 +87,15 @@ AI 的第二个毛病，是它永远都能给你一个答案。跟它聊久了�
 
 ## 安装
 
-### 普通聊天用户（ChatGPT / Claude / Gemini）
+### 日常聊天用户（Claude / ChatGPT / Gemini / Grok）
 
-不需要懂代码，也不用装任何插件：
-- **单次试用**：下载 [`SKILL.md`](./SKILL.md) 直接拖进聊天窗口，补一句“按这份规则回答”，当前对话即刻生效。
-- **长期生效**：复制 [`SKILL.md`](./SKILL.md) 的内容，粘贴到对应平台的指令设置里即可：
-  - **ChatGPT**：`设置 → 个性化 → 自定义指令`，或放进 **Project / 自定义 GPT**；
-  - **Claude**：新建 **Project** 粘进 `Project Instructions`，或放进 `设置 → 偏好设置`；
-  - **Gemini**：新建一个 **Gem**，粘贴进指令栏（或直接上传 `SKILL.md`）。
+主流 AI 聊天平台现已原生支持开放的 **`SKILL.md`（Agent Skills）** 标准，下载本仓库的 [`SKILL.md`](./SKILL.md)（或整个仓库 `.zip`）直接导入即可：
+
+- **Claude（网页版 / 桌面端）**：打开 `Customize → Skills`（或 `Settings → Capabilities → Skills`）→ 点击 **Upload Skills** 上传包含 `SKILL.md` 的 `.zip` 并开启开关。
+- **ChatGPT（网页版 / 桌面端）**：打开侧边栏 **Skills** → 点击 **Add / Upload** 上传 `SKILL.md` 或 `.zip`（若账号暂未开放原生 Skills，可放进 **Project → Sources**）；启用后自动触发或用 `@` 呼出。
+- **Gemini（网页版）**：打开侧边栏 `Customize → Skills` → 点击 **Create** 导入 `SKILL.md`；启用后自动触发，或直接 `@` / `/` 呼出。
+- **Grok**：原生兼容 `SKILL.md`，可在对话中用 `/create-skill` 导入，或放入 `~/.grok/skills/hegel/`。
+- **零门槛单次体验**：也可以把 [`SKILL.md`](./SKILL.md) 直接拖进任意聊天窗口，说一句“按这份规则回答”立即试用。
 
 ### AI 编程工具（Antigravity / Codex / Claude Code）
 

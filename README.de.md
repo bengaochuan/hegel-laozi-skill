@@ -87,14 +87,15 @@ Eine normale KI antwortet fast garantiert mit *„Kein Problem! Hier ist eine ko
 
 ## Installation
 
-### Für normale Chat-Nutzer (ChatGPT / Claude / Gemini)
+### Für normale Chat-Nutzer (Claude / ChatGPT / Gemini / Grok)
 
-Keine Programmierkenntnisse und keine Plugins nötig:
-- **Schnell testen (einzelner Chat)**: [`SKILL.md`](./SKILL.md) herunterladen, direkt ins Chatfenster ziehen und dazuschreiben: *„Halte dich an diese Regeln.“*
-- **Dauerhaft aktivieren**: Den Inhalt von [`SKILL.md`](./SKILL.md) einfach in den eigenen Anweisungen hinterlegen:
-  - **ChatGPT**: `Einstellungen → Personalisierung → Benutzerdefinierte Anweisungen`, oder in einem **Projekt / eigenen GPT**;
-  - **Claude**: Neues **Projekt** anlegen und unter `Project Instructions` einfügen (oder global unter `Einstellungen → Präferenzen`);
-  - **Gemini**: Ein neues **Gem** erstellen und den Text in die Anweisungen einfügen (oder `SKILL.md` direkt hochladen).
+Die großen KI-Chat-Apps unterstützen inzwischen nativ den offenen **`SKILL.md` (Agent Skills)**-Standard – einfach [`SKILL.md`](./SKILL.md) (oder das Repo als `.zip`) herunterladen und direkt importieren:
+
+- **Claude (Web / Desktop)**: Unter `Customize → Skills` (oder `Settings → Capabilities → Skills`) auf **Upload Skills** klicken, eine `.zip` mit `SKILL.md` hochladen und aktivieren.
+- **ChatGPT (Web / Desktop)**: In der Seitenleiste **Skills** öffnen → auf **Add / Upload** klicken und `SKILL.md` oder `.zip` hochladen (falls native Skills im Tarif noch nicht freigeschaltet sind, unter **Project → Sources** hinterlegen); danach automatisch oder per `@` aufrufbar.
+- **Gemini (Web)**: In der Seitenleiste `Customize → Skills` öffnen → **Create** wählen und `SKILL.md` hochladen; greift automatisch oder direkt per `@` / `/`.
+- **Grok**: Unterstützt `SKILL.md` nativ – über `/create-skill` importieren oder in `~/.grok/skills/hegel/` ablegen.
+- **Schnell testen (einzelner Chat)**: Alternativ [`SKILL.md`](./SKILL.md) einfach direkt ins Chatfenster ziehen und dazuschreiben: *„Halte dich an diese Regeln.“*
 
 ### Für Coding-Agents (Antigravity / Codex / Claude Code)
 

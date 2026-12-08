@@ -87,14 +87,15 @@ A standard AI will almost certainly reply with *"Absolutely! Here's a tight yet 
 
 ## Install
 
-### Everyday Chat Users (ChatGPT / Claude / Gemini)
+### Everyday Chat Users (Claude / ChatGPT / Gemini / Grok)
 
-No coding or plugins required:
-- **Quick try (single chat)**: Download [`SKILL.md`](./SKILL.md), drop it straight into your chat window, and say *"Follow these instructions."*
-- **Always on (across chats)**: Paste the contents of [`SKILL.md`](./SKILL.md) into your platform's custom instructions:
-  - **ChatGPT**: `Settings → Personalization → Custom Instructions`, or add it to a **Project / Custom GPT**;
-  - **Claude**: Create a **Project** and paste into `Project Instructions` (or `Settings → Profile → Preferences`);
-  - **Gemini**: Create a **Gem** and paste into its instructions (or upload `SKILL.md`).
+Major AI chat apps now natively support the open **`SKILL.md` (Agent Skills)** standard—just download [`SKILL.md`](./SKILL.md) (or the repo `.zip`) and import it directly:
+
+- **Claude (Web / Desktop)**: Go to `Customize → Skills` (or `Settings → Capabilities → Skills`) → click **Upload Skills**, upload a `.zip` containing `SKILL.md`, and toggle it on.
+- **ChatGPT (Web / Desktop)**: Open **Skills** in the sidebar → click **Add / Upload** and upload `SKILL.md` or a `.zip` (if native Skills isn't enabled on your plan yet, upload it to **Project → Sources**); once enabled, it triggers automatically or via `@`.
+- **Gemini (Web)**: Open `Customize → Skills` in the sidebar → click **Create** and upload `SKILL.md`; triggers automatically or inline via `@` / `/`.
+- **Grok**: Natively supports `SKILL.md`—import via `/create-skill` or place it in `~/.grok/skills/hegel/`.
+- **Quick single-chat try**: You can also drop [`SKILL.md`](./SKILL.md) straight into any chat window and say *"Follow these instructions."*
 
 ### Coding Agents (Antigravity / Codex / Claude Code)
 
