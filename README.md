@@ -87,12 +87,23 @@ A standard AI will almost certainly reply with *"Absolutely! Here's a tight yet 
 
 ## Install
 
+### Everyday Chat Users (ChatGPT / Claude / Gemini)
+
+No coding or plugins required:
+- **Quick try (single chat)**: Download [`SKILL.md`](./SKILL.md), drop it straight into your chat window, and say *"Follow these instructions."*
+- **Always on (across chats)**: Paste the contents of [`SKILL.md`](./SKILL.md) into your platform's custom instructions:
+  - **ChatGPT**: `Settings → Personalization → Custom Instructions`, or add it to a **Project / Custom GPT**;
+  - **Claude**: Create a **Project** and paste into `Project Instructions` (or `Settings → Profile → Preferences`);
+  - **Gemini**: Create a **Gem** and paste into its instructions (or upload `SKILL.md`).
+
+### Coding Agents (Antigravity / Codex / Claude Code)
+
 ```bash
 npx skills add bengaochuan/hegel-laozi-skill
 ```
 
 <details>
-<summary>Manual install (Antigravity / Codex / Claude Code)</summary>
+<summary>Manual install paths</summary>
 
 Copy `SKILL.md` into `hegel/SKILL.md` under your tool's skill folder:
 - **Antigravity**: `.agents/skills/hegel/` (project) · `~/.gemini/config/skills/hegel/` (global)

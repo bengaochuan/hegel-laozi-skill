@@ -87,12 +87,23 @@ AI 的第二个毛病，是它永远都能给你一个答案。跟它聊久了�
 
 ## 安装
 
+### 普通聊天用户（ChatGPT / Claude / Gemini）
+
+不需要懂代码，也不用装任何插件：
+- **单次试用**：下载 [`SKILL.md`](./SKILL.md) 直接拖进聊天窗口，补一句“按这份规则回答”，当前对话即刻生效。
+- **长期生效**：复制 [`SKILL.md`](./SKILL.md) 的内容，粘贴到对应平台的指令设置里即可：
+  - **ChatGPT**：`设置 → 个性化 → 自定义指令`，或放进 **Project / 自定义 GPT**；
+  - **Claude**：新建 **Project** 粘进 `Project Instructions`，或放进 `设置 → 偏好设置`；
+  - **Gemini**：新建一个 **Gem**，粘贴进指令栏（或直接上传 `SKILL.md`）。
+
+### AI 编程工具（Antigravity / Codex / Claude Code）
+
 ```bash
 npx skills add bengaochuan/hegel-laozi-skill
 ```
 
 <details>
-<summary>手动安装（Antigravity / Codex / Claude Code）</summary>
+<summary>手动安装路径</summary>
 
 将 `SKILL.md` 放到对应工具的 `hegel/` 技能目录即可：
 - **Antigravity**：`.agents/skills/hegel/`（当前项目） · `~/.gemini/config/skills/hegel/`（全局）

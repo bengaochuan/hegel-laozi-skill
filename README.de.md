@@ -87,12 +87,23 @@ Eine normale KI antwortet fast garantiert mit *„Kein Problem! Hier ist eine ko
 
 ## Installation
 
+### Für normale Chat-Nutzer (ChatGPT / Claude / Gemini)
+
+Keine Programmierkenntnisse und keine Plugins nötig:
+- **Schnell testen (einzelner Chat)**: [`SKILL.md`](./SKILL.md) herunterladen, direkt ins Chatfenster ziehen und dazuschreiben: *„Halte dich an diese Regeln.“*
+- **Dauerhaft aktivieren**: Den Inhalt von [`SKILL.md`](./SKILL.md) einfach in den eigenen Anweisungen hinterlegen:
+  - **ChatGPT**: `Einstellungen → Personalisierung → Benutzerdefinierte Anweisungen`, oder in einem **Projekt / eigenen GPT**;
+  - **Claude**: Neues **Projekt** anlegen und unter `Project Instructions` einfügen (oder global unter `Einstellungen → Präferenzen`);
+  - **Gemini**: Ein neues **Gem** erstellen und den Text in die Anweisungen einfügen (oder `SKILL.md` direkt hochladen).
+
+### Für Coding-Agents (Antigravity / Codex / Claude Code)
+
 ```bash
 npx skills add bengaochuan/hegel-laozi-skill
 ```
 
 <details>
-<summary>Manuelle Installation (Antigravity / Codex / Claude Code)</summary>
+<summary>Manuelle Installationspfade</summary>
 
 `SKILL.md` in den Ordner `hegel/` des jeweiligen Tools legen:
 - **Antigravity**: `.agents/skills/hegel/` (Projekt) · `~/.gemini/config/skills/hegel/` (Global)
