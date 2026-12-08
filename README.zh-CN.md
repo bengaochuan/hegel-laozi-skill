@@ -87,15 +87,17 @@ AI 的第二个毛病，是它永远都能给你一个答案。跟它聊久了�
 
 ## 安装
 
-### 日常聊天用户（Claude / ChatGPT / Gemini / Grok）
+### 日常聊天用户（豆包 / Kimi / Claude / ChatGPT / Gemini / Grok）
 
-主流 AI 聊天平台现已原生支持开放的 **`SKILL.md`（Agent Skills）** 标准，下载本仓库的 [`SKILL.md`](./SKILL.md)（或整个仓库 `.zip`）直接导入即可：
+国内外主流 AI 聊天平台现已原生支持开放的 **`SKILL.md`（Agent Skills）** 标准，下载本仓库的 [`SKILL.md`](./SKILL.md)（或整个仓库 `.zip`）直接导入即可：
 
+- **豆包（电脑客户端）**：打开「技能·连接器·伙伴」→「我的技能」→「新建 → 上传技能」，直接拖入包含 `SKILL.md` 的文件夹；启用后用自然语言或 `/` 即可触发。
+- **Kimi（网页版 / Kimi Work）**：直接在对话框发一句*“帮我从这个 GitHub 仓库安装技能：https://github.com/bengaochuan/hegel-laozi-skill”* 保存到“我的技能”（或在 Kimi Work 技能管理上传 `SKILL.md` / `.zip`），之后敲 `/` 或自然语言调用。
 - **Claude（网页版 / 桌面端）**：打开 `Customize → Skills`（或 `Settings → Capabilities → Skills`）→ 点击 **Upload Skills** 上传包含 `SKILL.md` 的 `.zip` 并开启开关。
 - **ChatGPT（网页版 / 桌面端）**：打开侧边栏 **Skills** → 点击 **Add / Upload** 上传 `SKILL.md` 或 `.zip`（若账号暂未开放原生 Skills，可放进 **Project → Sources**）；启用后自动触发或用 `@` 呼出。
 - **Gemini（网页版）**：打开侧边栏 `Customize → Skills` → 点击 **Create** 导入 `SKILL.md`；启用后自动触发，或直接 `@` / `/` 呼出。
 - **Grok**：原生兼容 `SKILL.md`，可在对话中用 `/create-skill` 导入，或放入 `~/.grok/skills/hegel/`。
-- **零门槛单次体验**：也可以把 [`SKILL.md`](./SKILL.md) 直接拖进任意聊天窗口，说一句“按这份规则回答”立即试用。
+- **DeepSeek / 通义千问 / 腾讯元宝及任意聊天窗口**：工作台/智能体平台支持上传 `SKILL.md` 压缩包；日常网页或 App 聊天也可直接把 [`SKILL.md`](./SKILL.md) 拖进对话框，补一句“按这份规则回答”立即单次体验。
 
 ### AI 编程工具（Antigravity / Codex / Claude Code）
 
